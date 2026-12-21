@@ -9,12 +9,17 @@ Também venho explorando **Inteligência Artificial, agentes de IA, automação 
 
 Aqui no meu GitHub compartilho projetos acadêmicos, projetos desenvolvidos durante formações e experimentos que fazem parte da minha jornada de aprendizado e evolução na programação.
 
+🌐 **Portfólio:** [Acesse meu site](https://courageous-choux-89430b.netlify.app)
+
 ---
 
 ## 🌐 Onde me encontrar
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/christopher-magalhães-1bb45b200/">
+  <a href="https://courageous-choux-89430b.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar%20site-B8F36B?style=for-the-badge&logo=googlechrome&logoColor=101110" />
+  </a>
+  <a href="https://www.linkedin.com/in/christopher-magalh%C3%A3es-1bb45b200/">
     <img src="https://img.shields.io/badge/LinkedIn-Christopher%20Magalh%C3%A3es-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/christopherbmagalhaes-coder">
@@ -89,7 +94,6 @@ Conhecimentos introdutórios em segurança de aplicações e práticas de desenv
 
 ---
 
-
 ## 📊 Minhas Estatísticas
 
 <table align="center">
@@ -116,7 +120,6 @@ Conhecimentos introdutórios em segurança de aplicações e práticas de desenv
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=christopherbmagalhaes-coder&theme=tokyonight&hide_border=true&border_radius=12&locale=pt_BR" width="75%" />
 </p>
-
 
 ---
 
